@@ -86,6 +86,7 @@ Hide your IP address
 - [VPN over SSH](https://wiki.archlinux.org/index.php/VPN_over_SSH) - ArchWiki page describing how to achieve a poor man's VPN with SSH tunneling.
 - [/r/VPNTorrents](https://www.reddit.com/r/VPNTorrents) - This is for the discussion of torrenting (and similar P2P protocols) using VPN type technology.
 - [VPN comparison](https://thatoneprivacysite.net/simple-vpn-comparison-chart/) - Comprehensive tool for comparing VPN services.
+- [LumSub client guides](https://github.com/lumsub-tech/lumsub-guides) - Step-by-step guides for importing a VPN subscription into Shadowrocket, Hiddify, Clash Verge Rev and FlClash (Chinese, with an English overview). Maintained by LumSub.
 
 ### Self-hosted VPNs
 
