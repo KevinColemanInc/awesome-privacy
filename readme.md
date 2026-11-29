@@ -121,6 +121,7 @@ Hide your IP address
 - [EFF browser privacy test](https://panopticlick.eff.org/tracker) - Test privacy settings of your web browser.
 - [Privacy checkup](https://ipinfo.info/html/privacy-check.php) - Test privacy / trackability of your web browser.
 - [Privacy test by Tenta](https://tenta.com/test/) - Test privacy settings on browser.
+- [vDNS DoH Speed Test & .mobileconfig Generator](https://vdns.one/tools/dns-test) - Free, zero-logging RFC 8484 DNS-over-HTTPS latency test and browser-local Apple `.mobileconfig` encrypted DNS profile generator.
 
 ## Network privacy
 
