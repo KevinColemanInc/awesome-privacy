@@ -166,6 +166,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [CanvasBlocker (FF)](https://addons.mozilla.org/en-US/firefox/addon/canvasblocker/) - Prevents fingerprinting in Firefox.
 - [Cookie AutoDelete](https://addons.mozilla.org/en-US/firefox/addon/cookie-autodelete/) - Deletes unnused cookies on tab close.
 - [Decentraleyes](https://decentraleyes.org/) - Protects against tracking with a local CDN (Content Delivery Network) emulation.
+- [BakaBlocker](https://gitlab.com/YKupriyanov/BakaBlocker) - Zero-telemetry native content and tracker blocker for macOS and iOS powered by an O(1) C11 mmap hash table engine.
 - [uBlock Origin](https://github.com/gorhill/uBlock) - An efficient and essential blocker for Chromium and Firefox. Fast, lean, and powerful.
 - [TamperMonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en) - The world's most popular userscript manager.
 - [WebRTC Network Limiter](https://chrome.google.com/webstore/detail/webrtc-network-limiter/npeicpdbkakmehahjeeohfdhnlpdklia?hl=en) - Configures how WebRTC's network traffic is routed by changing Chrome's privacy settings.
@@ -200,6 +201,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [Cherry](https://github.com/rafael-santiago/cherry) - A self-hosted webchat server that supports HTTPS.
 - [Signal](https://whispersystems.org/) - Free peer reviewed scalable encryption chat.
 - [Wire](https://wire.com) - End-to-end chats, calls, and documents.
+- [Null Messenger](https://gitlab.com/YKupriyanov/NullMessenger) - Zero-identity ephemeral peer-to-peer messenger disguised as a calculator with ChaCha20-Poly1305 encryption and 3-hop onion routing.
 - [Ricochet](https://ricochet.im/) - End-to-end serverless Tor chat
 
 ### Image
@@ -266,6 +268,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 
 ### Command line tools
 
+- [Kage](https://gitlab.com/YKupriyanov/Kage) - Deniable zero-trace encrypted vault and polyglot MP4/PNG steganography utility for macOS with hardware USB kill-switch protection.
 - [lethe](https://github.com/rafael-santiago/lethe) - A cross-platform data wiping tool that implements data destruction suggestions given by Bruce Schneier in his book ``Applied Cryptography``.
 
 ## Blogs
