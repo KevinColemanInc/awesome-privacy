@@ -173,6 +173,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [NoScript](https://noscript.net/getit) - Allow active content to run only from sites you trust, and protect yourself against XSS and clickjacking attacks. 
 - [Violentmonkey](https://violentmonkey.github.io/) - An open-source userscript manager.
 - [Firefox Profilemaker](https://ffprofile.com/) - Creates privacy focused Firefox profiles that you can easily configure to match your needs and preferences.
+- [EPUB Reader by Palingo](https://github.com/ashenp/palingo-epub-reader) - Open-source (MIT) offline EPUB reader extension for Chrome, Edge, and Firefox with zero telemetry and local IndexedDB storage.
 
 ### Userscripts
 
