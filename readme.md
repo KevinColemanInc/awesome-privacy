@@ -138,6 +138,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 ### DNS-based blocking
 
 - [AdGuard Home](https://adguard.com/en/adguard-home/overview.html) - Self-hosted DNS server that blocks ads and trackers across a network.
+- [Kage](https://gitlab.com/YKupriyanov/Kage) - Native macOS network stealth and telemetry shield with DNS-over-TLS, RFC 8446 TLS SNI splitting, 9-feed threat sinkhole, compromised process freeze, and Mac stealer watchdog.
 - [Pi-hole](https://pi-hole.net/) - Self-hosted DNS filtering for ads and trackers across a network.
 
 ## Search engines
@@ -200,6 +201,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [Cherry](https://github.com/rafael-santiago/cherry) - A self-hosted webchat server that supports HTTPS.
 - [Signal](https://whispersystems.org/) - Free peer reviewed scalable encryption chat.
 - [Wire](https://wire.com) - End-to-end chats, calls, and documents.
+- [Null Messenger](https://gitlab.com/YKupriyanov/NullMessenger) - Zero-storage RAM-only ephemeral messenger over decentralized BitTorrent DHT with 20-second message burn, 60-second Ed25519 room rotation, built-in OpenGL RAM keyboard, and 0.1ms snatch wipe.
 - [Ricochet](https://ricochet.im/) - End-to-end serverless Tor chat
 
 ### Image
@@ -281,6 +283,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [Prism Break](https://prism-break.org/en/) - Opt out of global data surveillance programs like PRISM, XKeyscore, and Tempora.
 - [/r/privacy](https://www.reddit.com/r/privacy/) - The intersection of technology, privacy, and freedom in a digital world.
 - [Any Soft Keyboard](https://github.com/AnySoftKeyboard/AnySoftKeyboard) - A privacy-focused keyboard.
+- [BakaBlocker](https://gitlab.com/YKupriyanov/BakaBlocker) - Rootless, PC-free Android tool that disables 260+ built-in 24/7 firmware spyware services and CPU throttlers in one tap and locks background drainers in an AppOps/BPF Background Jail.
 - [PrivacyTools](https://www.privacytools.io/) - Services, tools, and knowledge to protect your privacy against global mass surveillance
 - [switching.software](https://switching.software/) - Ethical, easy-to-use and privacy-conscious alternatives to well-known software.
 
