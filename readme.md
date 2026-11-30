@@ -173,6 +173,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [NoScript](https://noscript.net/getit) - Allow active content to run only from sites you trust, and protect yourself against XSS and clickjacking attacks. 
 - [Violentmonkey](https://violentmonkey.github.io/) - An open-source userscript manager.
 - [Firefox Profilemaker](https://ffprofile.com/) - Creates privacy focused Firefox profiles that you can easily configure to match your needs and preferences.
+- [Off Grid AI browser extension](https://github.com/off-grid-ai/browser-extension) - Summarize and chat with web pages using AI models that run locally in the Off Grid AI Desktop app, so page text is not sent to a cloud AI service. Open source (AGPL-3.0); needs Off Grid AI Desktop Pro (paid).
 
 ### Userscripts
 
