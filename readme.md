@@ -283,6 +283,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [Any Soft Keyboard](https://github.com/AnySoftKeyboard/AnySoftKeyboard) - A privacy-focused keyboard.
 - [PrivacyTools](https://www.privacytools.io/) - Services, tools, and knowledge to protect your privacy against global mass surveillance
 - [switching.software](https://switching.software/) - Ethical, easy-to-use and privacy-conscious alternatives to well-known software.
+- [404ME](https://github.com/DamienDrash/404me) - Open-source local app and CLI (alpha) that drafts GDPR objection and erasure requests to data brokers and people-search sites and tracks deadlines and reminders.
 
 
 ## Contribute
