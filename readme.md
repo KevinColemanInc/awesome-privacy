@@ -267,6 +267,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 ### Command line tools
 
 - [lethe](https://github.com/rafael-santiago/lethe) - A cross-platform data wiping tool that implements data destruction suggestions given by Bruce Schneier in his book ``Applied Cryptography``.
+- [superbill-npi-cli](https://github.com/hanzili/superbill-npi-cli) - Zero-dependency offline Node.js CLI for HIPAA Safe Harbor CSV de-identification, CMS NPI-1/NPI-2 Luhn validation, and local CPT/POS lookups without uploading PHI.
 
 ## Blogs
 
