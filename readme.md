@@ -236,6 +236,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [BitWarden](https://bitwarden.com) - Open source password management with Cloud syncing.
 - [LessPass](https://lesspass.com/) - No sync password management
 - [Pass](https://www.passwordstore.org/) Simple GPG/Git password manager. Follows the Unix philosophy.
+- [Infinity Vaults](https://www.infinityvaults.com/) - Encrypted iPhone vault for passwords, cards, files and photos that needs no account.
 
 ### Burner electronics
 
