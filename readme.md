@@ -56,7 +56,7 @@
 - [Destroy-Windows-10-Spying](http://m.majorgeeks.com/files/details/destroy_windows_10_spying.html) - Destroy Windows Spying tool.
 - [Tron](https://www.reddit.com/r/TronScript) - Tron, an automated PC cleanup script.
 - [Tallow](https://github.com/basil00/TorWall) - Tallow is a transparent Tor firewall and proxying solution for Windows.
-- [cam_mic_tray](https://github.com/6801318d8d/cam_mic_tray) - Tray light that shows when any program uses the microphone, the webcam or screen sharing, logs each session, and can turn them off after N minutes without an answer (Windows 11, KDE Plasma).
+- [On Air](https://github.com/6801318d8d/on_air) - Tray light that shows when any program uses the microphone, the webcam or screen sharing, logs each session, and asks whether to close the programs when you have been away (Windows 11, Linux).
   
 ## Antivirus
 - [MalwareBytes](https://www.malwarebytes.com/) - "Crushes malware so you are protected and your machine keeps running smoothly."
