@@ -283,6 +283,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [Any Soft Keyboard](https://github.com/AnySoftKeyboard/AnySoftKeyboard) - A privacy-focused keyboard.
 - [PrivacyTools](https://www.privacytools.io/) - Services, tools, and knowledge to protect your privacy against global mass surveillance
 - [switching.software](https://switching.software/) - Ethical, easy-to-use and privacy-conscious alternatives to well-known software.
+- [PII Shield](https://zidliu11-ops.github.io/pii-shield/) - MIT-licensed single-file browser-local (`Network = 0`) tool for redacting PII and API keys before pasting text into AI chats or documents, with deterministic local restoration ([source](https://github.com/zidliu11-ops/zidliu11-ops.github.io/tree/main/pii-shield)).
 
 
 ## Contribute
