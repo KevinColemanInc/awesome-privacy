@@ -173,6 +173,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [NoScript](https://noscript.net/getit) - Allow active content to run only from sites you trust, and protect yourself against XSS and clickjacking attacks. 
 - [Violentmonkey](https://violentmonkey.github.io/) - An open-source userscript manager.
 - [Firefox Profilemaker](https://ffprofile.com/) - Creates privacy focused Firefox profiles that you can easily configure to match your needs and preferences.
+- [Emojery](https://emojery.app) - Emoji reactions beside Like buttons with no ads or third-party trackers; counts are recountable from a public log.
 
 ### Userscripts
 
