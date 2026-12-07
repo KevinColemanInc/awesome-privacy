@@ -205,6 +205,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 ### Image
 
   - [ExifCleaner](https://exifcleaner.com/) - Open source app to remove exif metadata from images.
+  - [Offline GIF Editor](https://offlinegifeditor.com/) - Privacy-first, zero-upload browser GIF editor, compressor, and frame inspector that runs entirely client-side with no ads or tracking (companion OSS inspector on [GitHub](https://github.com/soler-yang/gif89a-frame-disposal-inspector)).
 
 ### Video
 
