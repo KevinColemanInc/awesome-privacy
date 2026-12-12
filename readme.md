@@ -283,6 +283,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [Any Soft Keyboard](https://github.com/AnySoftKeyboard/AnySoftKeyboard) - A privacy-focused keyboard.
 - [PrivacyTools](https://www.privacytools.io/) - Services, tools, and knowledge to protect your privacy against global mass surveillance
 - [switching.software](https://switching.software/) - Ethical, easy-to-use and privacy-conscious alternatives to well-known software.
+- [Offline Pro Tools](https://aa8601213213.github.io/offline-pro-tools/) - 100% local, zero-upload browser utilities for PDF, image, and developer workflows with no tracking or ads.
 
 
 ## Contribute
