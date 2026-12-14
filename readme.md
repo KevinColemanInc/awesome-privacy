@@ -174,6 +174,8 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [Violentmonkey](https://violentmonkey.github.io/) - An open-source userscript manager.
 - [Firefox Profilemaker](https://ffprofile.com/) - Creates privacy focused Firefox profiles that you can easily configure to match your needs and preferences.
 
+- [ClipIQ](https://clipiq.connectez.xyz/) - Local clipboard history for Chrome as typed cards, with Ctrl+Shift+V fuzzy search, ;snippets and burn-after-pasting clips; free, no account. [Install](https://clipiq-go.mukulgupta0014.workers.dev/directory).
+
 ### Userscripts
 
 - [AntiAdware](https://greasyfork.org/en/scripts/4294-antiadware) - Remove forced download accelerators, managers, and adware on supported websites.
