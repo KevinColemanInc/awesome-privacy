@@ -283,6 +283,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [Any Soft Keyboard](https://github.com/AnySoftKeyboard/AnySoftKeyboard) - A privacy-focused keyboard.
 - [PrivacyTools](https://www.privacytools.io/) - Services, tools, and knowledge to protect your privacy against global mass surveillance
 - [switching.software](https://switching.software/) - Ethical, easy-to-use and privacy-conscious alternatives to well-known software.
+- [QuorumProof Zero-Egress PII HMAC Tokenizer](https://quorumproof.com/tools/zero-egress-pii-hmac-tokenizer/) - Free client-side browser utility that scrambles and matches PII and employee IDs across CSV files using HMAC-SHA256 in browser memory without uploading records.
 
 
 ## Contribute
