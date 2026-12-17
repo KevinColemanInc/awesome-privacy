@@ -205,6 +205,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 ### Image
 
   - [ExifCleaner](https://exifcleaner.com/) - Open source app to remove exif metadata from images.
+  - [MetaOut](https://metaout.com/) - Open-source browser-local metadata & C2PA remover for photos, videos, PDF, Office docs, and MP3 ([source](https://github.com/whhxf/metaout-core)).
 
 ### Video
 
