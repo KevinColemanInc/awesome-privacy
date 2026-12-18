@@ -283,6 +283,8 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [Any Soft Keyboard](https://github.com/AnySoftKeyboard/AnySoftKeyboard) - A privacy-focused keyboard.
 - [PrivacyTools](https://www.privacytools.io/) - Services, tools, and knowledge to protect your privacy against global mass surveillance
 - [switching.software](https://switching.software/) - Ethical, easy-to-use and privacy-conscious alternatives to well-known software.
+- [Curtain](https://clydetools.com/) - Native macOS privacy blackout and click-blocking overlay for screen sharing and AI screen agents, requiring zero Screen Recording permission (paid one-time, closed source, free demo included).
+- [StubSheet](https://clydetools.com/stubsheet/) - Offline macOS receipt OCR review and Schedule C CSV/ZIP exporter using on-device Apple Vision with zero network calls (paid one-time, closed source).
 
 
 ## Contribute
