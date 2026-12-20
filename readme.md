@@ -275,6 +275,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [A Better Online Experience](https://web.archive.org/web/20180807021324/https://gacallea.github.io/posts/a-better-online-experience/) (archive.org link, original content down) - macOS & iOS privacy configurations for email, browsing, and more.
 - [Google alternatives](https://restoreprivacy.com/google-alternatives/) - Privacy-focused alternaties to Google services.
 - [The Hitchhiker's Guide to Online Anonymity](https://anonymousplanet.org/index.html) - Guidance to creating (truly) anonymous identities.
+- [DPDP-Compliant Air-Gapped 70B Legal LLM Architecture](https://www.gurdharam.com/blog/dpdp-air-gapped-legal-llm) - Guide to loopback-only local LLM inference and offline retrieval with zero outbound HTTP traffic under India's DPDP Act 2023.
 
 ## Miscellaneous
 
