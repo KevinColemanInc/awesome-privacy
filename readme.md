@@ -267,6 +267,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 ### Command line tools
 
 - [lethe](https://github.com/rafael-santiago/lethe) - A cross-platform data wiping tool that implements data destruction suggestions given by Bruce Schneier in his book ``Applied Cryptography``.
+- [F*ck Data Brokers](https://databrokers.dev/) - Open-source, local-first Python CLI, desktop workflow, and MCP server for preparing and tracking data-access, deletion, and opt-out requests; it supports manual or optional user-owned mail workflows and does not treat delivery as proof of deletion.
 
 ## Blogs
 
