@@ -247,6 +247,7 @@ Hide your IP address
 - [A Better Online Experience](https://web.archive.org/web/20180807021324/https://gacallea.github.io/posts/a-better-online-experience/) (archive.org link, original content down) - macOS & iOS privacy configurations for email, browsing, and more.
 - [Google alternatives](https://restoreprivacy.com/google-alternatives/) - Privacy-focused alternaties to Google services.
 - [The Hitchhiker's Guide to Online Anonymity](https://anonymousplanet.org/index.html) - Guidance to creating (truly) anonymous identities.
+- [What Is Chat Control?](https://wethepurple.org/articles/what-is-chat-control) - Plain-language explainer of the EU proposal to scan private messages, and what it means for end-to-end encryption.
 
 ## Miscellaneous
 
