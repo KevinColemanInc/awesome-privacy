@@ -138,6 +138,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 ### DNS-based blocking
 
 - [AdGuard Home](https://adguard.com/en/adguard-home/overview.html) - Self-hosted DNS server that blocks ads and trackers across a network.
+- [Net Labs Home](https://protagonistlabs.app/netlabs-home/) - Self-hosted, open-source DNS filter for a home network, with blocked services, hours and safe search per device.
 - [Pi-hole](https://pi-hole.net/) - Self-hosted DNS filtering for ads and trackers across a network.
 
 ## Search engines
