@@ -121,6 +121,7 @@ Hide your IP address
 - [EFF browser privacy test](https://panopticlick.eff.org/tracker) - Test privacy settings of your web browser.
 - [Privacy checkup](https://ipinfo.info/html/privacy-check.php) - Test privacy / trackability of your web browser.
 - [Privacy test by Tenta](https://tenta.com/test/) - Test privacy settings on browser.
+- [AnonymFlow DNS leak test](https://anonymflow.com/en/tools/dns-leak-test) - Free, no-signup test that shows which DNS resolvers your browser reaches, to check whether a VPN leaks DNS queries.
 
 ## Network privacy
 
