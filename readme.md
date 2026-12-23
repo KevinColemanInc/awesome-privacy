@@ -121,6 +121,7 @@ Hide your IP address
 - [EFF browser privacy test](https://panopticlick.eff.org/tracker) - Test privacy settings of your web browser.
 - [Privacy checkup](https://ipinfo.info/html/privacy-check.php) - Test privacy / trackability of your web browser.
 - [Privacy test by Tenta](https://tenta.com/test/) - Test privacy settings on browser.
+- [Frame Leak Test](https://frameprivacy.com/leak-test) - Free browser test for DNS, WebRTC, and IPv6 leaks, fingerprinting exposure, and Global Privacy Control, with no account required.
 
 ## Network privacy
 
@@ -173,6 +174,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [NoScript](https://noscript.net/getit) - Allow active content to run only from sites you trust, and protect yourself against XSS and clickjacking attacks. 
 - [Violentmonkey](https://violentmonkey.github.io/) - An open-source userscript manager.
 - [Firefox Profilemaker](https://ffprofile.com/) - Creates privacy focused Firefox profiles that you can easily configure to match your needs and preferences.
+- [Frame Browser Extension](https://github.com/frameprivacy/frame-extension) - Open-source (MIT) Manifest V3 extension for Firefox, Chromium, and Safari with WebRTC IP leak protection, tracking link stripping, fingerprinting protection, and Global Privacy Control.
 
 ### Userscripts
 
@@ -283,6 +285,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [Any Soft Keyboard](https://github.com/AnySoftKeyboard/AnySoftKeyboard) - A privacy-focused keyboard.
 - [PrivacyTools](https://www.privacytools.io/) - Services, tools, and knowledge to protect your privacy against global mass surveillance
 - [switching.software](https://switching.software/) - Ethical, easy-to-use and privacy-conscious alternatives to well-known software.
+- [Frame Data-Broker Opt-Out Directory](https://frameprivacy.com/tools/data-brokers) - Free, browser-local searchable directory of data broker and people-search opt-out pages for Canada, the United States, and Europe.
 
 
 ## Contribute
