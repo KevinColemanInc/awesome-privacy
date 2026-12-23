@@ -74,6 +74,7 @@ Hide your IP address
 ### VPN providers
 
 - [Mullvad VPN](https://mullvad.net/) - Paid VPN service that uses an account number in place of an email address.
+- [URnetwork](https://ur.io) - Open-source, decentralized VPN whose traffic exits through members' devices; an account needs no email address.
 
 ### VPN Guides and Tutorials
 
