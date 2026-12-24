@@ -154,6 +154,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [Net runner](https://netrunner.cc) - To cater to powerusers and meet the demands of 4chan's /g.
 - [Cliqz](https://cliqz.com) - Ad blocking and private search mobile web browser.
 - [Firefox](https://www.mozilla.org/en-US/firefox/new/) - Privacy-first web browser with lots of addons to further increase privacy.
+- [Dilobra](https://github.com/junaidman/dilobra) - Android browser with per-site ad blocking and optional tracker blocking across apps.
 
 ### Extensions & plugins for web browsers
 
