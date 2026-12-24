@@ -267,6 +267,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 ### Command line tools
 
 - [lethe](https://github.com/rafael-santiago/lethe) - A cross-platform data wiping tool that implements data destruction suggestions given by Bruce Schneier in his book ``Applied Cryptography``.
+- [sophon-pdf-audit](https://github.com/Sophon-LLC/sophon-mcp) - MIT-licensed offline CLI, `pre-commit` hook, and stdio MCP server that audits PDFs locally for failed black-box redactions, residual XMP/DocInfo metadata, hidden annotations, and incremental-save revision history before sharing.
 
 ## Blogs
 
