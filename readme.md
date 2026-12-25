@@ -281,6 +281,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [Prism Break](https://prism-break.org/en/) - Opt out of global data surveillance programs like PRISM, XKeyscore, and Tempora.
 - [/r/privacy](https://www.reddit.com/r/privacy/) - The intersection of technology, privacy, and freedom in a digital world.
 - [Any Soft Keyboard](https://github.com/AnySoftKeyboard/AnySoftKeyboard) - A privacy-focused keyboard.
+- [VoxtMini](https://actnow.dev/voxtmini) ([source](https://github.com/hehehai/VoxtMini)) - Open-source voice typing for Mac. Speech recognition runs on the device by default, so audio is not sent to a server unless you pick a remote service.
 - [PrivacyTools](https://www.privacytools.io/) - Services, tools, and knowledge to protect your privacy against global mass surveillance
 - [switching.software](https://switching.software/) - Ethical, easy-to-use and privacy-conscious alternatives to well-known software.
 
