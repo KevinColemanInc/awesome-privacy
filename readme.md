@@ -281,6 +281,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [Prism Break](https://prism-break.org/en/) - Opt out of global data surveillance programs like PRISM, XKeyscore, and Tempora.
 - [/r/privacy](https://www.reddit.com/r/privacy/) - The intersection of technology, privacy, and freedom in a digital world.
 - [Any Soft Keyboard](https://github.com/AnySoftKeyboard/AnySoftKeyboard) - A privacy-focused keyboard.
+- [Offline Efficiency Toolkit](https://github.com/nicaima009-ctrl/offline-efficiency-toolkit) - Single-file HTML utilities for 100% offline CSV encoding rescue, chunked SHA-256/512 hashing, and binary metadata inspection with kernel-enforced `connect-src 'none'` CSP.
 - [PrivacyTools](https://www.privacytools.io/) - Services, tools, and knowledge to protect your privacy against global mass surveillance
 - [switching.software](https://switching.software/) - Ethical, easy-to-use and privacy-conscious alternatives to well-known software.
 
