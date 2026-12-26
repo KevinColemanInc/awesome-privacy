@@ -205,6 +205,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 ### Image
 
   - [ExifCleaner](https://exifcleaner.com/) - Open source app to remove exif metadata from images.
+  - [Remove photo location](https://skin.brainy.ae/remove-photo-location) - Free web tool that removes GPS coordinates, the date and camera data from a copy of a JPEG, PNG or WebP photo. It runs in the browser, without uploading the photo. Not open source.
 
 ### Video
 
