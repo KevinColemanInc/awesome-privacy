@@ -260,6 +260,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [Tresorit](https://tresorit.com) - Cloud back up protected by Swiss data protection laws (but hosted on Microsoft Azure) with client side encryption.
 - [SpiderOak](https://spideroak.com) - Cloud back up with client side decryption only.
 - [NextCloud](https://nextcloud.com) - Open source, self-hosted file share and communication platform based in Germany.
+- [BharatBox](https://github.com/itspsr/bharatbox) - Self-hosted Google Photos/Drive alternative for families on an old laptop (AGPL, beta).
 - [Least Authority S4](https://leastauthority.com/) - think AWS S3 but with client-side encrypted.
 
 ## System utilities
