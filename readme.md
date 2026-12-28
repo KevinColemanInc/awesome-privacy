@@ -201,6 +201,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [Signal](https://whispersystems.org/) - Free peer reviewed scalable encryption chat.
 - [Wire](https://wire.com) - End-to-end chats, calls, and documents.
 - [Ricochet](https://ricochet.im/) - End-to-end serverless Tor chat
+- [Ephemeral Chat](https://ephemeral.nexuslink.gg/) - Encrypted browser chat that pairs two people directly over WebRTC, keeps messages in RAM, and uses X25519 key exchange with AES-256-GCM.
 
 ### Image
 
