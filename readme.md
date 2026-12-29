@@ -161,6 +161,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [Privacy badger - EFF](https://www.eff.org/privacybadger) - Block ads and other tracking services.
 - [HTTPS everywhere - EFF](https://www.eff.org/https-everywhere) - Prefers encrypted sessions.
 - [Click&Clean](https://www.hotcleaner.com/clickclean_chrome.html) - Private data cleaner for Chrome and Firefox.
+- [Coupang Purchase & VAT Receipt Reconciler](https://coupang.metamirror.club/?utm_source=github&utm_medium=directory&utm_campaign=kevin_awesome_privacy_20261229) - Local-first Chrome extension for Korean Coupang VAT receipt reconciliation & HomeTax/Douzone accounting export with zero cloud upload ([Chrome Web Store v1.3.2](https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb?utm_source=github&utm_medium=directory&utm_campaign=kevin_awesome_privacy_20261229), [Release & Sandbox Fixtures](https://github.com/ldc861117/coupang-reconciler-site/releases/tag/v1.3.2)).
 - [Firefox Focus browser](https://www.mozilla.org/en-US/firefox/focus/) - Automatic ad blocking and tracking protection on iOS and Android.
 - [DNS service](https://1.1.1.1/) - Privacy-first consumer DNS service by Cloudflare.
 - [CanvasBlocker (FF)](https://addons.mozilla.org/en-US/firefox/addon/canvasblocker/) - Prevents fingerprinting in Firefox.
