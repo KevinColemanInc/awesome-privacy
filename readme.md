@@ -223,6 +223,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [Mailfence](https://mailfence.com) - Based in Belgium – 500 MB free; 20 GB Pro
 - [Tutanota](https://tutanota.com) - Based in Germany – 1 GB free; 10 GB Pro
 - [Mailbox.org](https://mailbox.org) - Based in Germany – 2 GB storage
+- [Free Custom Domain Email](https://freecustomdomain.email/) - Hosted mailboxes on your own domain with passkey sign-in and encrypted message storage. The provider holds the mail keys.
 - [Mail-in-a-box](https://mailinabox.email/) - Host your own email on your own server
 - [Forward Email](https://forwardemail.net) (@forwardemail) - the only 100% open-source, encrypted, and privacy-focused email service.
 
