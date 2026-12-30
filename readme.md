@@ -121,6 +121,7 @@ Hide your IP address
 - [EFF browser privacy test](https://panopticlick.eff.org/tracker) - Test privacy settings of your web browser.
 - [Privacy checkup](https://ipinfo.info/html/privacy-check.php) - Test privacy / trackability of your web browser.
 - [Privacy test by Tenta](https://tenta.com/test/) - Test privacy settings on browser.
+- [What Your Browser Leaks Checker](https://atavacron.com/headers/) - Shows the request headers, IP and network details, TLS signals and browser details your browser sends to websites, with a plain-English note for each.
 
 ## Network privacy
 
