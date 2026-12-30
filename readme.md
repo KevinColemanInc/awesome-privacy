@@ -173,6 +173,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 - [NoScript](https://noscript.net/getit) - Allow active content to run only from sites you trust, and protect yourself against XSS and clickjacking attacks. 
 - [Violentmonkey](https://violentmonkey.github.io/) - An open-source userscript manager.
 - [Firefox Profilemaker](https://ffprofile.com/) - Creates privacy focused Firefox profiles that you can easily configure to match your needs and preferences.
+- [ZeroHeader](https://github.com/Liebreich-Software/zeroheader) - Local-first Chrome & Edge Manifest V3 HTTP header editor with zero install-time `host_permissions`, CSP `connect-src 'none'`, reproducible build, and a `VERIFY_ZERO_NETWORK.sh` audit script (free core, optional Pro tier).
 
 ### Userscripts
 
