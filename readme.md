@@ -138,6 +138,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 ### DNS-based blocking
 
 - [AdGuard Home](https://adguard.com/en/adguard-home/overview.html) - Self-hosted DNS server that blocks ads and trackers across a network.
+- [iOS tracker domains](https://github.com/Bahoz420/ios-tracker-domains) - Open list of tracker domains seen in iPhone apps with their owners, also as a blocklist for AdGuard Home and Pi-hole 6.
 - [Pi-hole](https://pi-hole.net/) - Self-hosted DNS filtering for ads and trackers across a network.
 
 ## Search engines
