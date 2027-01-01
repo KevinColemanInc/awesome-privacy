@@ -56,6 +56,7 @@
 - [Destroy-Windows-10-Spying](http://m.majorgeeks.com/files/details/destroy_windows_10_spying.html) - Destroy Windows Spying tool.
 - [Tron](https://www.reddit.com/r/TronScript) - Tron, an automated PC cleanup script.
 - [Tallow](https://github.com/basil00/TorWall) - Tallow is a transparent Tor firewall and proxying solution for Windows.
+- [AI Chat Exporter](https://neocortexai.in/ai-chat-exporter) - Privacy-first Chrome extension to export ChatGPT, Claude, Gemini, and DeepSeek conversations to PDF, Markdown, and JSON 100% locally.
   
 ## Antivirus
 - [MalwareBytes](https://www.malwarebytes.com/) - "Crushes malware so you are protected and your machine keeps running smoothly."
