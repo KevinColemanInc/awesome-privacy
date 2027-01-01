@@ -205,6 +205,7 @@ See [Trustworthy Technology’s Networking overview](https://trustworthy.technol
 ### Image
 
   - [ExifCleaner](https://exifcleaner.com/) - Open source app to remove exif metadata from images.
+  - [LocalMetaClean](https://localmetaclean.com/remove-metadata-from-video/) - Zero-upload browser tool to inspect and strip GPS and device metadata from MP4/MOV videos, PDFs, and photos locally without re-encoding (core MP4 parser is MIT open source).
 
 ### Video
 
